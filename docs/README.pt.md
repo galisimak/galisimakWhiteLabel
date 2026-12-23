@@ -6,7 +6,7 @@
 
 O GalisimaK White Label é uma plataforma iGaming completa: apostas esportivas, cassino, cassino ao vivo, trading ao vivo, carteira, bônus e painel de gestão em um só sistema. Você entra com a marca e o mercado; nós, com a plataforma e a manutenção.
 
-[Telegram](https://t.me/iGamingVertex) · [Formulário de contato](https://galisimak.app/pt/contact) · [Site](https://galisimak.app/pt)
+[Telegram](https://t.me/Gkwhitelable) · [Formulário de contato](https://galisimak.app/pt/contact) · [Site](https://galisimak.app/pt)
 
 ![Início](../screenshots/en/desktop-home.webp)
 
@@ -291,7 +291,7 @@ Feitas em nosso site demo em 23 de dezembro de 2026. Jogos, odds e ofertas mudam
 
 ## Contato
 
-- Telegram: [@iGamingVertex](https://t.me/iGamingVertex)
+- Telegram: [@Gkwhitelable](https://t.me/Gkwhitelable)
 - Formulário de contato: [galisimak.app/pt/contact](https://galisimak.app/pt/contact)
 - Site: [galisimak.app/pt](https://galisimak.app/pt)
 

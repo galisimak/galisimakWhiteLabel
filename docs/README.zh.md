@@ -6,7 +6,7 @@
 
 GalisimaK White Label 是一套完整的 iGaming 平台：体育博彩、娱乐场、真人娱乐场、实时交易、钱包、奖金和管理后台集于一个系统。品牌和市场由您掌握，平台及其维护由我们负责。
 
-[Telegram](https://t.me/iGamingVertex) · [联系表单](https://galisimak.app/zh/contact) · [网站](https://galisimak.app/zh)
+[Telegram](https://t.me/Gkwhitelable) · [联系表单](https://galisimak.app/zh/contact) · [网站](https://galisimak.app/zh)
 
 ![首页](../screenshots/en/desktop-home.webp)
 
@@ -291,7 +291,7 @@ GalisimaK White Label 是一套完整的 iGaming 平台：体育博彩、娱乐�
 
 ## 联系我们
 
-- Telegram: [@iGamingVertex](https://t.me/iGamingVertex)
+- Telegram: [@Gkwhitelable](https://t.me/Gkwhitelable)
 - 联系表单: [galisimak.app/zh/contact](https://galisimak.app/zh/contact)
 - 网站: [galisimak.app/zh](https://galisimak.app/zh)
 

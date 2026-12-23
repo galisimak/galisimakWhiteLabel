@@ -8,7 +8,7 @@
 
 GalisimaK White Label منصة متكاملة: مراهنات رياضية، كازينو، كازينو مباشر، تداول مباشر، محفظة، مكافآت ولوحة إدارة في نظام واحد. العلامة والسوق لك، والمنصة وصيانتها علينا.
 
-[تيليجرام](https://t.me/iGamingVertex) · [نموذج التواصل](https://galisimak.app/ar/contact) · [الموقع](https://galisimak.app/ar)
+[تيليجرام](https://t.me/Gkwhitelable) · [نموذج التواصل](https://galisimak.app/ar/contact) · [الموقع](https://galisimak.app/ar)
 
 ![الرئيسية](../screenshots/ar/desktop-home.webp)
 
@@ -293,7 +293,7 @@ GalisimaK White Label منصة متكاملة: مراهنات رياضية، ك�
 
 ## تواصل معنا
 
-- تيليجرام: [@iGamingVertex](https://t.me/iGamingVertex)
+- تيليجرام: [@Gkwhitelable](https://t.me/Gkwhitelable)
 - نموذج التواصل: [galisimak.app/ar/contact](https://galisimak.app/ar/contact)
 - الموقع: [galisimak.app/ar](https://galisimak.app/ar)
 

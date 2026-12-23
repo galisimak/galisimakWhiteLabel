@@ -6,7 +6,7 @@
 
 GalisimaK White Label — готовая iGaming-платформа: ставки на спорт, казино, живое казино, live-трейдинг, кошелёк, бонусы и панель управления в одной системе. Бренд и рынок — ваши, платформа и её поддержка — наши.
 
-[Telegram](https://t.me/iGamingVertex) · [Форма связи](https://galisimak.app/ru/contact) · [Сайт](https://galisimak.app/ru)
+[Telegram](https://t.me/Gkwhitelable) · [Форма связи](https://galisimak.app/ru/contact) · [Сайт](https://galisimak.app/ru)
 
 ![Главная](../screenshots/en/desktop-home.webp)
 
@@ -291,7 +291,7 @@ GalisimaK White Label — готовая iGaming-платформа: ставк�
 
 ## Контакты
 
-- Telegram: [@iGamingVertex](https://t.me/iGamingVertex)
+- Telegram: [@Gkwhitelable](https://t.me/Gkwhitelable)
 - Форма связи: [galisimak.app/ru/contact](https://galisimak.app/ru/contact)
 - Сайт: [galisimak.app/ru](https://galisimak.app/ru)
 

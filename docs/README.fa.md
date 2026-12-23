@@ -8,7 +8,7 @@
 
 وایت‌لیبل GalisimaK یک پلتفرم کامل است: پیش‌بینی ورزشی، کازینو، کازینوی زنده، لایو ترید، کیف پول، بونوس و پنل مدیریت در یک سیستم. برند و بازار با شما، پلتفرم و نگهداری آن با ما.
 
-[تلگرام](https://t.me/iGamingVertex) · [فرم تماس](https://galisimak.app/fa/contact) · [وب‌سایت](https://galisimak.app/fa)
+[تلگرام](https://t.me/Gkwhitelable) · [فرم تماس](https://galisimak.app/fa/contact) · [وب‌سایت](https://galisimak.app/fa)
 
 ![صفحه‌ی اول](../screenshots/fa/desktop-home.webp)
 
@@ -293,7 +293,7 @@
 
 ## تماس
 
-- تلگرام: [@iGamingVertex](https://t.me/iGamingVertex)
+- تلگرام: [@Gkwhitelable](https://t.me/Gkwhitelable)
 - فرم تماس: [galisimak.app/fa/contact](https://galisimak.app/fa/contact)
 - وب‌سایت: [galisimak.app/fa](https://galisimak.app/fa)
 
