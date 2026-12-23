@@ -6,7 +6,7 @@
 
 GalisimaK White Label eksiksiz bir iGaming platformudur: spor bahisleri, casino, canlı casino, canlı trade, cüzdan, bonuslar ve yönetim paneli tek sistemde. Marka ve pazar sizden, platform ve bakımı bizden.
 
-[Telegram](https://t.me/Gkwhitelable) · [İletişim formu](https://galisimak.app/tr/contact) · [Web sitesi](https://galisimak.app/tr)
+**Telegram: [@Gkwhitelable](https://t.me/Gkwhitelable)**
 
 ![Ana sayfa](../screenshots/en/desktop-home.webp)
 
@@ -292,8 +292,6 @@ Fiyat, pazarınıza ve seçtiğiniz ürünlere bağlıdır. Teklif için bize ya
 ## İletişim
 
 - Telegram: [@Gkwhitelable](https://t.me/Gkwhitelable)
-- İletişim formu: [galisimak.app/tr/contact](https://galisimak.app/tr/contact)
-- Web sitesi: [galisimak.app/tr](https://galisimak.app/tr)
 
 ## Not
 
